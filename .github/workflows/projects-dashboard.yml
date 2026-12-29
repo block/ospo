@@ -58,7 +58,7 @@ jobs:
           npm install -g pnpm
 
       - name: Install, build, and upload your site
-        uses: withastro/action@v6.1.1
+        uses: withastro/action@v6.1.4
         with:
           path: ./projects-dashboard
           node-version: 20
@@ -72,7 +72,7 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Download Artifacts
-        uses: actions/download-artifact@v8.0.1
+        uses: actions/download-artifact@v8.0.2
         with:
           name: github-pages
           path: projects-dashboard-site
@@ -87,7 +87,7 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: JamesIves/github-pages-deploy-action@v4.8.0
+        uses: JamesIves/github-pages-deploy-action@v4.9.0
         with:
           branch: gh-pages
           folder: projects-dashboard-site
